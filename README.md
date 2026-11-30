@@ -28,16 +28,14 @@ python -m http.server 8080
 
 ## Desplegar en Vercel
 
-1. Sube este repositorio a GitHub.
-2. En Vercel (cuenta de José) → **Add New… → Project** → importa el repo.
-3. Framework Preset: **Other**. No hace falta build command ni output directory (es estático; la raíz del repo es el sitio).
-4. **Deploy**. Vercel sirve `index.html` y usa `404.html` para las rutas no encontradas.
+El sitio está desplegado en la cuenta de Vercel de José y conectado a este repo (rama `main`, Framework **Other**, sin build).
+
+Vercel (plan Hobby) solo despliega commits cuyo autor es José. Si sube cambios otra persona, José tiene que hacer después un commit propio (por ejemplo, editar este README en GitHub → **Commit changes** en `main`) para que se publique.
 
 ## Pendientes
 
-- Añadir `assets/cv/CV-ES.pdf` y `CV-EN.pdf` y enlazarlos desde el botón «Descargar CV».
-- Confirmar la URL de LinkedIn (hoy enlaza a `#`).
-- Decidir si se aplica al CV (`cv.html` y el PDF) el mismo feedback que a la web (sin cifras de personal ni «llave en mano»).
-- Dominio propio (p. ej. josefinatopadron.com) apuntado a Vercel.
+- Dominio propio (josefinatopadron.com) apuntado a Vercel.
+- Confirmar las fechas de Swing Stage y Forklift (hoy «—»).
+- Versión en inglés de la web.
 
 Contenido y decisiones: ver `../contenido-portafolio.md` y `../bitacora.md`.
