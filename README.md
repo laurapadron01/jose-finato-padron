@@ -2,7 +2,7 @@
 
 Sitio web estático (una sola página) del portafolio de José Finato Padrón, ingeniero industrial y jefe de obra. Sin framework ni build: HTML + CSS + JavaScript puro, listo para desplegar en Vercel.
 Publicado: V4 Fusión.
-Actualizado: 30/11/2026.
+Actualizado: 30/11/2026
 
 ## Estructura
 
