@@ -1,6 +1,7 @@
 # Portafolio — José Antonio Finato Padrón
 
 Sitio web estático (una sola página) del portafolio de José Finato Padrón, ingeniero industrial y jefe de obra. Sin framework ni build: HTML + CSS + JavaScript puro, listo para desplegar en Vercel.
+Publicado: V4 Fusión.
 
 ## Estructura
 
