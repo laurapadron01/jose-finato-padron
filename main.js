@@ -53,20 +53,6 @@
     });
   });
 
-  /* ---- Acordeón de experiencia ---- */
-  document.querySelectorAll(".exp-row").forEach(function (row) {
-    var main = row.querySelector(".exp-row-main");
-    var detail = row.querySelector(".exp-detail");
-    function toggle() {
-      var open = row.classList.toggle("open");
-      detail.style.maxHeight = open ? detail.scrollHeight + "px" : "0";
-    }
-    main.addEventListener("click", toggle);
-    row.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
-    });
-  });
-
   /* ---- Galerías ---- */
   var GALLERIES = {
     fis: { title: "FIS Financial Center", imgs: count("fis", 8) },

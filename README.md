@@ -6,8 +6,8 @@ Sitio web estático (una sola página) del portafolio de José Finato Padrón, i
 
 ```
 index.html      · página principal (8 secciones + overlays)
-styles.css      · estilos y tokens del diseño V2 (crema · naranja · madera)
-main.js         · interacciones (nav, flip, acordeón, galerías, menú, toast)
+styles.css      · estilos y tokens del diseño V4 «Fusión» (estética V2 crema · naranja · madera + estructura simple V3)
+main.js         · interacciones (nav, flip de competencias, galerías, menú, toast)
 404.html        · página de error
 assets/img/     · imágenes optimizadas (WebP) + favicon
 assets/cv/      · CV en PDF (pendiente de añadir: CV-ES.pdf / CV-EN.pdf)
@@ -35,7 +35,7 @@ python -m http.server 8080
 
 - Añadir `assets/cv/CV-ES.pdf` y `CV-EN.pdf` y enlazarlos desde el botón «Descargar CV».
 - Confirmar la URL de LinkedIn (hoy enlaza a `#`).
-- Decisiones de diseño abiertas (feedback de José): la foto de la sección «Enfoque» y el tag «Reformas llave en mano».
+- Decidir si se aplica al CV (`cv.html` y el PDF) el mismo feedback que a la web (sin cifras de personal ni «llave en mano»).
 - Dominio propio (p. ej. josefinatopadron.com) apuntado a Vercel.
 
 Contenido y decisiones: ver `../contenido-portafolio.md` y `../bitacora.md`.
