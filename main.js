@@ -143,6 +143,26 @@
     });
   });
 
+  /* ---- Enlaces de email ----
+     En móvil, mailto: abre la app de correo. En escritorio muchas veces no hay
+     programa de correo configurado y mailto: no hace nada, así que se abre la
+     redacción de Gmail en una pestaña nueva y se copia el email por si se usa
+     otro proveedor. */
+  var EMAIL = "josefinatopadron@gmail.com";
+  var SUBJECT = "Contacto desde el portafolio";
+  var isTouch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+  document.querySelectorAll(".js-mail").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (isTouch) return; // deja actuar al mailto:
+      e.preventDefault();
+      var url = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(EMAIL) + "&su=" + encodeURIComponent(SUBJECT);
+      window.open(url, "_blank", "noopener");
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(EMAIL).then(function () { showToast("Email copiado: " + EMAIL); }).catch(function () {});
+      }
+    });
+  });
+
   /* ---- Teclado global ---- */
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { closeGallery(); closeMobileMenu(); }
